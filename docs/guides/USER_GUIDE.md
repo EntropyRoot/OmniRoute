@@ -1290,7 +1290,7 @@ OmniRoute ships with a **score-driven auto-router** that picks the best model fo
 | `auto/coding`  | Coding tasks: prefers Claude, GPT-5, GLM, Kimi, Qwen Coder, DeepSeek coders                 |
 | `auto/cheap`   | Lowest $/token, accepts higher latency                                                      |
 | `auto/fast`    | Lowest latency, ignores cost                                                                |
-| `auto/offline` | Local-only providers (Ollama, vLLM, llama.cpp) — useful for air-gapped setups               |
+| `auto/offline` | Favors quota headroom and provider health. Requests can go to remote providers.             |
 | `auto/smart`   | Reasoning quality first (Opus, GPT-5 xhigh, R1, GLM 5.1 reasoning)                          |
 | `auto/lkgp`    | "Last Known Good Provider" — pins to the last successful provider, then falls back to rules |
 
